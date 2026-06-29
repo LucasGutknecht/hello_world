@@ -1,0 +1,6 @@
+-mdisable-hardware-atomics
+"-specs=/Users/lucasgutknecht/esp/hello_world/build/specs/picolibc.specs"
+-mlongcalls
+-fno-builtin-memcpy
+-fno-builtin-memset
+-fno-builtin-bzero

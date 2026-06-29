@@ -1,0 +1,67 @@
+Command: ninja all
+[0/1] Re-running CMake...
+-- Component directory /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/mqtt does not contain a CMakeLists.txt file. No component will be added
+-- Minimal build - ON
+-- git rev-parse returned 'fatal: not a git repository (or any of the parent directories): .git'
+-- Could not use 'git describe' to determine PROJECT_VER.
+-- Building ESP-IDF components for target esp32s3
+NOTICE: Processing 2 dependencies:
+NOTICE: [1/2] lvgl/lvgl (9.4.0)
+NOTICE: [2/2] idf (6.0.1)
+-- ESP-TEE is currently supported only on the esp32c6;esp32h2;esp32c5;esp32c61 SoCs
+-- KCONFIG_REPORT_VERBOSITY not set, using default
+-- Project sdkconfig file /Users/lucasgutknecht/esp/hello_world/sdkconfig
+-- Compiler supported targets: xtensa-esp-elf
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- App "hello_world" version: 1
+-- Setting up mbedtls configuration
+-- Linkage type is PUBLIC
+-- Adding linker script /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_hal_wdt/esp32s3/rom.wdt.ld
+-- Adding linker script /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_system/ld/esp32s3/memory.ld.in
+--   -> Preprocessing .in script: /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_system/ld/esp32s3/memory.ld.in
+-- Adding linker script /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_system/ld/esp32s3/sections.ld.in
+--   -> Preprocessing .in script: /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_system/ld/esp32s3/sections.ld.in
+--   -> Applying ldgen processing: /Users/lucasgutknecht/esp/hello_world/build/esp-idf/esp_system/ld/sections.ld.in
+-- Adding linker script /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.ld
+-- Adding linker script /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.api.ld
+-- Adding linker script /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.bt_funcs.ld
+-- Adding linker script /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.libgcc.ld
+-- Adding linker script /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.version.ld
+-- Adding linker script /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_master.ld
+-- Adding linker script /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_50.ld
+-- Adding linker script /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_smp.ld
+-- Adding linker script /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_dtm.ld
+-- Adding linker script /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_test.ld
+-- Adding linker script /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_scan.ld
+-- Adding linker script /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.libc.ld
+-- Adding linker script /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/soc/esp32s3/ld/esp32s3.peripherals.ld
+-- Components: app_update bootloader bootloader_support cxx driver efuse esp_app_format esp_blockdev esp_bootloader_format esp_common esp_driver_bitscrambler esp_driver_dma esp_driver_gpio esp_driver_i2c esp_driver_i2s esp_driver_parlio esp_driver_spi esp_hal_ana_conv esp_hal_clock esp_hal_dma esp_hal_gpio esp_hal_gpspi esp_hal_i2c esp_hal_i2s esp_hal_lcd esp_hal_mspi esp_hal_parlio esp_hal_pmu esp_hal_rtc_timer esp_hal_security esp_hal_timg esp_hal_touch_sens esp_hal_twai esp_hal_uart esp_hal_usb esp_hal_wdt esp_hw_support esp_lcd esp_libc esp_mm esp_partition esp_pm esp_psram esp_ringbuf esp_rom esp_security esp_stdio esp_system esp_timer esp_usb_cdc_rom_console esptool_py freertos hal heap log lvgl__lvgl main mbedtls partition_table pthread soc spi_flash xtensa
+-- Component paths: /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/app_update /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/bootloader /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/bootloader_support /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/cxx /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/driver /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/efuse /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_app_format /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_blockdev /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_bootloader_format /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_common /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_driver_bitscrambler /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_driver_dma /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_driver_gpio /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_driver_i2c /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_driver_i2s /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_driver_parlio /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_driver_spi /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_hal_ana_conv /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_hal_clock /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_hal_dma /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_hal_gpio /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_hal_gpspi /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_hal_i2c /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_hal_i2s /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_hal_lcd /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_hal_mspi /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_hal_parlio /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_hal_pmu /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_hal_rtc_timer /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_hal_security /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_hal_timg /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_hal_touch_sens /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_hal_twai /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_hal_uart /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_hal_usb /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_hal_wdt /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_hw_support /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_lcd /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_libc /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_mm /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_partition /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_pm /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_psram /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_ringbuf /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_rom /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_security /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_stdio /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_system /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_timer /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esp_usb_cdc_rom_console /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/esptool_py /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/freertos /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/hal /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/heap /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/log /Users/lucasgutknecht/esp/hello_world/managed_components/lvgl__lvgl /Users/lucasgutknecht/esp/hello_world/main /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/mbedtls /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/partition_table /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/pthread /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/soc /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/spi_flash /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/xtensa
+-- Configuring done (8.2s)
+-- Generating done (0.5s)
+-- Build files have been written to: /Users/lucasgutknecht/esp/hello_world/build
+[1/11] Performing build step for 'bootloader'
+[1/1] cd /Users/lucasgutknecht/esp/hello_world/build/bootloader && /Users/lucasgutknecht/.espressif/tools/python/v6.0.1/venv/bin/python /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /Users/lucasgutknecht/esp/hello_world/build/bootloader/bootloader.bin
+Bootloader binary size 0x5240 bytes. 0x2dc0 bytes (36%) free.
+[2/11] No install step for 'bootloader'
+[3/11] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/sgp30.c.obj
+[4/11] Completed 'bootloader'
+[5/11] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/main.c.obj
+[6/11] Linking C static library esp-idf/main/libmain.a
+[7/11] Generating esp-idf/esp_system/ld/sections.ld
+[8/11] Linking CXX executable hello_world.elf
+[9/11] Generating binary image from built executable
+esptool v5.3.0
+Creating ESP32-S3 image...
+Merged 3 ELF sections.
+Successfully created ESP32-S3 image.
+Generated /Users/lucasgutknecht/esp/hello_world/build/hello_world.bin
+[10/11] cd /Users/lucasgutknecht/esp/hello_world/build && /Users/lucasgutknecht/.espressif/tools/python/v6.0.1/venv/bin/python /Users/lucasgutknecht/.espressif/v6.0.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /Users/lucasgutknecht/esp/hello_world/build/partition_table/partition-table.bin /Users/lucasgutknecht/esp/hello_world/build/hello_world.bin
+hello_world.bin binary size 0x6e590 bytes. Smallest app partition is 0x100000 bytes. 0x91a70 bytes (57%) free.
