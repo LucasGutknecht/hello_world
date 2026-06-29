@@ -1,7 +1,7 @@
 {
     "version":            "1.3",
     "project_name":       "hello_world",
-    "project_version":    "1",
+    "project_version":    "98383c8-dirty",
     "project_path":       "/Users/lucasgutknecht/esp/hello_world",
     "idf_path":           "/Users/lucasgutknecht/.espressif/v6.0.1/esp-idf",
     "build_dir":          "/Users/lucasgutknecht/esp/hello_world/build",
@@ -880,7 +880,7 @@
             "managed_reqs": [],
             "managed_priv_reqs": [ "lvgl__lvgl" ],
             "file": "/Users/lucasgutknecht/esp/hello_world/build/esp-idf/main/libmain.a",
-            "sources": [ "/Users/lucasgutknecht/esp/hello_world/main/main.c", "/Users/lucasgutknecht/esp/hello_world/main/sgp30.c" ],
+            "sources": [ "/Users/lucasgutknecht/esp/hello_world/main/main.c", "/Users/lucasgutknecht/esp/hello_world/main/display.c", "/Users/lucasgutknecht/esp/hello_world/main/sgp30.c" ],
             "include_dirs": [ "." ]
         },
         "mbedtls": {
